@@ -1,7 +1,6 @@
 ﻿env/
 *.csv
-dist/
-build/
+
 *.spec
 __pycache__/
 .gemini/
